@@ -12,6 +12,7 @@ import net.minecraft.world.item.BucketItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.Rarity;
+import net.neoforged.neoforge.common.DeferredSpawnEggItem;
 import net.neoforged.neoforge.registries.DeferredHolder;
 import net.neoforged.neoforge.registries.DeferredRegister;
 
@@ -92,4 +93,14 @@ public final class ModItems {
 			new BucketItem(ModFluids.chocolate(), new Item.Properties().craftRemainder(Items.BUCKET).stacksTo(1)));
 	public static final DeferredHolder<Item, ? extends Item> LIQUID_CANDY_BUCKET = ITEMS.register("liquid_candy_bucket", () ->
 			new BucketItem(ModFluids.candy(), new Item.Properties().craftRemainder(Items.BUCKET).stacksTo(1)));
+
+	// spawn eggs
+	public static final DeferredHolder<Item, ? extends Item> COTTON_CANDY_SHEEP_SPAWN_EGG = ITEMS.register("cotton_candy_sheep_spawn_egg", () ->
+			new DeferredSpawnEggItem(ModEntities.COTTON_CANDY_SHEEP, 0xff33ff, 0xffccff, new Item.Properties()));
+	public static final DeferredHolder<Item, ? extends Item> EASTER_CHICKEN_SPAWN_EGG = ITEMS.register("easter_chicken_spawn_egg", () ->
+			new DeferredSpawnEggItem(ModEntities.EASTER_CHICKEN, 0x996611, 0x774411, new Item.Properties()));
+	public static final DeferredHolder<Item, ? extends Item> GUMMY_MOUSE_SPAWN_EGG = ITEMS.register("gummy_mouse_spawn_egg", () ->
+			new DeferredSpawnEggItem(ModEntities.GUMMY_MOUSE, 0x00ff00, 0x33bb33, new Item.Properties()));
+	public static final DeferredHolder<Item, ? extends Item> GUMMY_BEAR_SPAWN_EGG = ITEMS.register("gummy_bear_spawn_egg", () ->
+			new DeferredSpawnEggItem(ModEntities.GUMMY_BEAR, 0x00ff00, 0x33bb33, new Item.Properties()));
 }

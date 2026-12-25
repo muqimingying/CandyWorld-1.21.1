@@ -1,5 +1,5 @@
 {
-  "parent": "block/block",
+  "render_type": "minecraft:translucent","parent": "block/block",
   "textures": {
     "particle": "candyworld:blocks/gummy_worm_block_opaque",
     "side": "candyworld:blocks/gummy_worm_block_opaque",

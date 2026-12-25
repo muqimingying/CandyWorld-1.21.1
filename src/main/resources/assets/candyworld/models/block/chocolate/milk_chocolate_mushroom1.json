@@ -1,5 +1,5 @@
 {
-  "parent": "block/cross",
+  "render_type": "minecraft:cutout","parent": "block/cross",
   "textures":
   {
     "cross": "candyworld:blocks/white_chocolate_mushroom1"

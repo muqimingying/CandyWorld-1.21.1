@@ -1,5 +1,5 @@
 {
-  "parent": "block/block",
+  "render_type": "minecraft:cutout","parent": "block/block",
   "textures": {
     "stick": "candyworld:blocks/cotton_candy_sapling",
     "candy": "candyworld:blocks/candy_grass_milk_top",

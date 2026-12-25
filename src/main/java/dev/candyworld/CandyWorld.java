@@ -33,6 +33,9 @@ public class CandyWorld {
         ModGroups.TABS.register(modBus);
         ModWorld.FEATURES.register(modBus);
 
+        modBus.addListener(ModEntities::registerSpawnPlacements);
+        modBus.addListener(ModEntities::registerAttributes);
+
         LOGGER.info("Candy World (unofficial 1.21.1 port) loading");
     }
 }

@@ -1,5 +1,5 @@
 {
-  "parent": "block/leaves",
+  "render_type": "minecraft:translucent","parent": "block/leaves",
   "textures": {
     "all": "candyworld:blocks/gummy_block_solid"
   }
