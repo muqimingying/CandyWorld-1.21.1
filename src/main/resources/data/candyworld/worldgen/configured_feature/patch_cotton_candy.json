@@ -1,0 +1,27 @@
+{
+  "type": "candyworld:random_rotated_patch",
+  "config": {
+    "y_spread": 3,
+    "can_replace": false,
+    "project": true,
+    "tries": 10,
+    "state_provider": {
+      "type": "minecraft:weighted_state_provider",
+      "entries": [
+        {
+          "data": {
+            "Name": "candyworld:cotton_candy_plant"
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "candyworld:cotton_candy_bush"
+          },
+          "weight": 2
+        }
+      ]
+    },
+    "xz_spread": 7
+  }
+}

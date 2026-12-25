@@ -34,6 +34,8 @@ public class CandyWorld {
         ModWorld.FEATURES.register(modBus);
         ModWorld.CARVERS.register(modBus);
         ModWorld.BIOME_SOURCES.register(modBus);
+	ModWorld.FOLIAGE_PLACER_TYPES.register(modBus);
+	ModWorld.TRUNK_PLACER_TYPES.register(modBus);
 
         modBus.addListener(ModEntities::registerSpawnPlacements);
         modBus.addListener(ModEntities::registerAttributes);

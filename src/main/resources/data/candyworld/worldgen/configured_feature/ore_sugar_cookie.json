@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:ore",
+  "config": {
+    "size": 3,
+    "discard_chance_on_air_exposure": 0.0,
+    "targets": [
+      {
+        "state": {
+          "Name": "candyworld:crystallized_sugar_cookie_ore"
+        },
+        "rule": {
+          "tag": "candyworld:sugar"
+        }
+      }
+    ]
+  }
+}

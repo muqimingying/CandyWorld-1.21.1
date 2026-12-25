@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:ore",
+  "config": {
+    "size": 20,
+    "discard_chance_on_air_exposure": 0.0,
+    "targets": [
+      {
+        "state": {
+          "Name": "candyworld:cookie_ore"
+        },
+        "rule": {
+          "tag": "minecraft:base_stone_overworld"
+        }
+      }
+    ]
+  }
+}

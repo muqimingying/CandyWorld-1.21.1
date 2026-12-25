@@ -1,0 +1,32 @@
+{
+  "type": "candyworld:candy_cane",
+  "config": {
+    "y_spread": 3,
+    "can_replace": false,
+    "project": false,
+    "tries": 16,
+    "column_height": {
+      "min_inclusive": 1,
+      "type": "minecraft:uniform",
+      "max_inclusive": 16
+    },
+    "state_provider": {
+      "type": "minecraft:weighted_state_provider",
+      "entries": [
+        {
+          "data": {
+            "Name": "candyworld:white_red_candy_cane_block"
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "candyworld:white_green_candy_cane_block"
+          },
+          "weight": 2
+        }
+      ]
+    },
+    "xz_spread": 7
+  }
+}

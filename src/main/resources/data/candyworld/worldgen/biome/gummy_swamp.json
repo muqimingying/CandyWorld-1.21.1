@@ -23,7 +23,10 @@
   },
   "features": [
     [],
-    [],
+    [
+      "candyworld:lake_chocolate",
+      "candyworld:lake_candy"
+    ],
     [],
     [],
     [],
@@ -35,11 +38,24 @@
       "minecraft:ore_redstone",
       "minecraft:ore_diamond",
       "minecraft:ore_lapis",
-      "minecraft:disk_clay"
+      "minecraft:disk_clay",
+      "candyworld:ore_milk_brownie",
+      "candyworld:ore_white_brownie",
+      "candyworld:ore_dark_brownie",
+      "candyworld:ore_teleport",
+      "candyworld:ore_sugar_sand",
+      "candyworld:ore_milk_brownie_overworld",
+      "candyworld:ore_white_brownie_overworld",
+      "candyworld:ore_dark_brownie_overworld",
+      "candyworld:ore_sugar_block",
+      "candyworld:ore_cookie",
+      "candyworld:ore_sugar_cookie"
     ],
     [],
     [],
-    [],
+    [
+      "candyworld:gummy_worm"
+    ],
     []
   ],
   "spawners": {

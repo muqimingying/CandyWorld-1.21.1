@@ -1,0 +1,20 @@
+{
+  "type": "candyworld:spike",
+  "config": {
+    "blacklist": [],
+    "chance": 24,
+    "maxLength": 12,
+    "minLength": 5,
+    "state_provider": {
+      "type": "minecraft:block",
+      "result_state": {
+        "Name": "candyworld:milk_chocolate_block"
+      }
+    },
+    "project": true,
+    "whitelist": [
+      "candyworld:candy_grass_block",
+      "candyworld:milk_brownie_block"
+    ]
+  }
+}

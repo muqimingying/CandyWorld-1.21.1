@@ -1,0 +1,72 @@
+{
+  "type": "minecraft:tree",
+  "config": {
+    "foliage_provider": {
+      "type": "minecraft:weighted_state_provider",
+      "entries": [
+        {
+          "data": {
+            "Name": "candyworld:milk_chocolate_leaves"
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "candyworld:white_chocolate_leaves"
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "candyworld:dark_chocolate_leaves"
+          },
+          "weight": 1
+        }
+      ]
+    },
+    "trunk_provider": {
+      "type": "minecraft:block",
+      "result_state": {
+        "Name": "candyworld:wafer_stick_block"
+      }
+    },
+    "ignore_vines": true,
+    "trunk_placer": {
+      "height_rand_a": 2,
+      "base_height": 5,
+      "height_rand_b": 1,
+      "type": "candyworld:candy_straight_trunk_placer"
+    },
+    "minimum_size": {
+      "upper_size": 1,
+      "lower_size": 0,
+      "type": "minecraft:two_layers_feature_size",
+      "limit": 1
+    },
+    "foliage_placer": {
+      "radius": {
+        "min_inclusive": 1,
+        "type": "minecraft:uniform",
+        "max_inclusive": 2
+      },
+      "trunk_height": {
+        "min_inclusive": 1,
+        "type": "minecraft:uniform",
+        "max_inclusive": 1
+      },
+      "type": "candyworld:chocolate_foliage_placer",
+      "offset": {
+        "min_inclusive": 0,
+        "type": "minecraft:uniform",
+        "max_inclusive": 2
+      }
+    },
+    "force_dirt": false,
+    "dirt_provider": {
+      "type": "minecraft:block",
+      "result_state": {
+        "Name": "candyworld:milk_brownie_block"
+      }
+    }
+  }
+}

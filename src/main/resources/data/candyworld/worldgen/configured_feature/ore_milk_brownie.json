@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:ore",
+  "config": {
+    "size": 25,
+    "discard_chance_on_air_exposure": 0.0,
+    "targets": [
+      {
+        "state": {
+          "Name": "candyworld:milk_brownie_block"
+        },
+        "rule": {
+          "tag": "candyworld:sugar"
+        }
+      }
+    ]
+  }
+}

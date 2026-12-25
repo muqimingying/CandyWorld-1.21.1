@@ -1,0 +1,20 @@
+{
+  "type": "candyworld:spike",
+  "config": {
+    "blacklist": [],
+    "chance": 8,
+    "maxLength": 8,
+    "minLength": 3,
+    "state_provider": {
+      "type": "minecraft:block",
+      "result_state": {
+        "Name": "candyworld:crystallized_sugar"
+      }
+    },
+    "project": true,
+    "whitelist": [
+      "candyworld:candy_grass_block",
+      "candyworld:milk_brownie_block"
+    ]
+  }
+}

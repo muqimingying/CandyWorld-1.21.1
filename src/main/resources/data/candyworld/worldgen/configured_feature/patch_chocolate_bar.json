@@ -1,0 +1,33 @@
+{
+  "type": "candyworld:random_rotated_patch",
+  "config": {
+    "y_spread": 3,
+    "can_replace": false,
+    "project": true,
+    "tries": 20,
+    "state_provider": {
+      "type": "minecraft:weighted_state_provider",
+      "entries": [
+        {
+          "data": {
+            "Name": "candyworld:milk_chocolate_bar_block"
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "candyworld:white_chocolate_bar_block"
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "candyworld:dark_chocolate_bar_block"
+          },
+          "weight": 1
+        }
+      ]
+    },
+    "xz_spread": 7
+  }
+}
