@@ -125,5 +125,11 @@
 
     "itemGroup.candyworld.items": "Candy World - Oggetti",
     "itemGroup.candyworld.blocks": "Candy World - Blocchi",
-    "itemGroup.candyworld.tools": "Candy World - Attrezzi"
+    "itemGroup.candyworld.tools": "Candy World - Attrezzi",
+    "item.candyworld.liquid_chocolate_bucket": "Secchio di cioccolato liquido",
+    "item.candyworld.liquid_candy_bucket": "Secchio di caramella liquida",
+    "item.candyworld.cotton_candy_sheep_spawn_egg": "Uovo di pecora di zucchero filato",
+    "item.candyworld.easter_chicken_spawn_egg": "Uovo di gallina di Pasqua",
+    "item.candyworld.gummy_mouse_spawn_egg": "Uovo di topo di gomma",
+    "item.candyworld.gummy_bear_spawn_egg": "Uovo di orso di gomma"
 }

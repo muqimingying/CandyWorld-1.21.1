@@ -125,5 +125,11 @@
 
     "itemGroup.candyworld.items": "糖果世界|物品",
     "itemGroup.candyworld.blocks": "糖果世界|方块",
-    "itemGroup.candyworld.tools": "糖果世界|工具"
+    "itemGroup.candyworld.tools": "糖果世界|工具",
+    "item.candyworld.liquid_chocolate_bucket": "液态巧克力桶",
+    "item.candyworld.liquid_candy_bucket": "液态糖果桶",
+    "item.candyworld.cotton_candy_sheep_spawn_egg": "棉花糖羊刷怪蛋",
+    "item.candyworld.easter_chicken_spawn_egg": "复活节鸡刷怪蛋",
+    "item.candyworld.gummy_mouse_spawn_egg": "软糖鼠刷怪蛋",
+    "item.candyworld.gummy_bear_spawn_egg": "软糖熊刷怪蛋"
 }
