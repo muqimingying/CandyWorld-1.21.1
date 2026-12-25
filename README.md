@@ -5,12 +5,12 @@ An unofficial port of **Candy World** by [ochotonida](https://github.com/ochoton
 **Candy World - ReCaramelized** port by [Mrbysco](https://github.com/Mrbysco/CandyWorld) (1.17.1, MIT).
 
 Candy World adds candy-themed biomes (Cotton Candy Plains, Chocolate Forest, Gummy Swamp),
-a Candy World dimension reached by eating a Magic Piece of Candy, candy food, tools, blocks and
+a Candy World dimension reached by using the Teleporter item (crafted from chocolate bars, blaze powder and chorus fruit), candy food, tools, blocks and
 four mobs (Cotton Candy Sheep, Easter Chicken, Gummy Mouse, Gummy Bear).
 
 ## Status
 
-Work in progress. See `licenses/` for the upstream license notices; code and assets are distributed under MIT
+All content of the 1.17.1 port has been ported (blocks, items, fluids, candy dimension with three biomes, world features, four mobs, 128 recipes) and the project builds; in-game testing is still in progress. See `licenses/` for the upstream license notices; code and assets are distributed under MIT
 with copyright retained by ochotonida (2018) and Mrbysco (2021).
 
 ## Build
