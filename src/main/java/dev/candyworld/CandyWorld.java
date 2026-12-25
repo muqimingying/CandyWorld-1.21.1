@@ -32,6 +32,8 @@ public class CandyWorld {
         ModBiomes.BIOMES.register(modBus);
         ModGroups.TABS.register(modBus);
         ModWorld.FEATURES.register(modBus);
+        ModWorld.CARVERS.register(modBus);
+        ModWorld.BIOME_SOURCES.register(modBus);
 
         modBus.addListener(ModEntities::registerSpawnPlacements);
         modBus.addListener(ModEntities::registerAttributes);

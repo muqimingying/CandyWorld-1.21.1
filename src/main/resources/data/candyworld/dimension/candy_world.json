@@ -1,0 +1,15 @@
+{
+  "type": "candyworld:candy_world",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "candyworld:candy_noise_config",
+    "biome_source": {
+      "type": "candyworld:biome_provider",
+      "biomes": [
+        "candyworld:gummy_swamp",
+        "candyworld:chocolate_forest",
+        "candyworld:cotton_candy_plains"
+      ]
+    }
+  }
+}

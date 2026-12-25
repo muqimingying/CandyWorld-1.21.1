@@ -1,0 +1,23 @@
+{
+  "values": [
+    "#minecraft:overworld_carver_replaceables",
+    "candyworld:crystallized_sugar",
+    "candyworld:sugar_sand",
+    "candyworld:red_gummy_block",
+    "candyworld:orange_gummy_block",
+    "candyworld:yellow_gummy_block",
+    "candyworld:white_gummy_block",
+    "candyworld:green_gummy_block",
+    "candyworld:red_hardened_gummy_block",
+    "candyworld:orange_hardened_gummy_block",
+    "candyworld:yellow_hardened_gummy_block",
+    "candyworld:white_hardened_gummy_block",
+    "candyworld:green_hardened_gummy_block",
+    "candyworld:candy_grass_block",
+    "candyworld:white_brownie_block",
+    "candyworld:chocolate_covered_white_brownie",
+    "candyworld:milk_brownie_block",
+    "candyworld:dark_candy_grass_block",
+    "candyworld:dark_brownie_block"
+  ]
+}
