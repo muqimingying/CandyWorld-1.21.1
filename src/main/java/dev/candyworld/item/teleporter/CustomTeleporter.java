@@ -23,11 +23,11 @@ public class CustomTeleporter {
 	public static Vec3 findTargetPos(ServerPlayer player, ServerLevel destWorld, boolean toCandyWorld) {
 		BlockPos pos = player.blockPosition();
 		if (toCandyWorld) {
-			// scan downwards from the top of the world at the player's current x/z
+			// scan downwards from the top of the world at the player's x/z; the returned position is the top-most non-air block itself
 			BlockPos.MutableBlockPos mutable = new BlockPos.MutableBlockPos(pos.getX(), destWorld.getMaxBuildHeight() - 1, pos.getZ());
 			for (int y = destWorld.getMaxBuildHeight() - 1; y >= destWorld.getMinBuildHeight(); y--) {
 				mutable.setY(y);
-				if (!destWorld.getBlockState(mutable).isAir()) {
+				if (!destWorld.getBlockState(mutable).isAir() && !destWorld.getBlockState(mutable).canBeReplaced()) {
 					pos = mutable.immutable();
 					break;
 				}
@@ -46,10 +46,9 @@ public class CustomTeleporter {
 	}
 
 	/**
-	 * Makes sure the landing spot in the Candy World is not inside liquid and has a solid platform.
+	 * Replaces the liquid under the landing position with a 3x3 crystallized sugar platform and clears the two blocks above it.
 	 */
-	public static void prepareLanding(ServerLevel destWorld, Vec3 pos) {
-		BlockPos blockpos = BlockPos.containing(pos);
+	public static void prepareLanding(ServerLevel destWorld, BlockPos blockpos) {
 		if (!destWorld.getFluidState(blockpos).isEmpty() || !destWorld.getFluidState(blockpos.above()).isEmpty()) {
 			BlockPos.betweenClosed(blockpos.getX() - 1, blockpos.getY() - 1, blockpos.getZ() - 1, blockpos.getX() + 1, blockpos.getY() - 1, blockpos.getZ() + 1).forEach(p -> {
 				if (!destWorld.getFluidState(p).isEmpty() || destWorld.getBlockState(p).getDestroySpeed(destWorld, p) >= 0) {
@@ -74,7 +73,13 @@ public class CustomTeleporter {
 				boolean toCandyWorld = dimension == ModDimension.CANDY_WORLD;
 				Vec3 target = findTargetPos(player, destinationWorld, toCandyWorld);
 				if (toCandyWorld) {
-					prepareLanding(destinationWorld, target);
+					// findTargetPos returns the top-most non-air block: stand on top of it, or build a platform when it is liquid
+					BlockPos landing = BlockPos.containing(target);
+					if (!destinationWorld.getFluidState(landing).isEmpty() || !destinationWorld.getFluidState(landing.above()).isEmpty()) {
+						prepareLanding(destinationWorld, landing);
+					} else {
+						target = Vec3.atBottomCenterOf(landing.above());
+					}
 				}
 				player.changeDimension(new DimensionTransition(destinationWorld, target, Vec3.ZERO, player.getYRot(), player.getXRot(), false, DimensionTransition.DO_NOTHING));
 			}

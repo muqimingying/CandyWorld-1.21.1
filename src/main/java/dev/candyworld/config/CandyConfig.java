@@ -33,15 +33,15 @@ public class CandyConfig {
 					.push("Biome");
 
 			weightCottonCandyPlains = builder
-					.comment("Overworld cotton candy plains biome weight. 0 to prevent generation in overworld")
+					.comment("Unused in 1.21.1: candy biomes only generate in the Candy World dimension (overworld biome injection is not available on NeoForge 21.1)")
 					.defineInRange("weightCottonCandyPlains", 1, 0, Integer.MAX_VALUE);
 
 			weightChocolateForest = builder
-					.comment("Overworld chocolate forest biome weight. 0 to prevent generation in overworld")
+					.comment("Unused in 1.21.1: candy biomes only generate in the Candy World dimension (overworld biome injection is not available on NeoForge 21.1)")
 					.defineInRange("weightChocolateForest", 1, 0, Integer.MAX_VALUE);
 
 			weightGummySwamp = builder
-					.comment("Overworld gummy swamp biome weight. 0 to prevent generation in overworld")
+					.comment("Unused in 1.21.1: candy biomes only generate in the Candy World dimension (overworld biome injection is not available on NeoForge 21.1)")
 					.defineInRange("weightGummySwamp", 1, 0, Integer.MAX_VALUE);
 
 			builder.pop();
@@ -49,23 +49,23 @@ public class CandyConfig {
 					.push("Mobs");
 
 			weightCottonCandySheep = builder
-					.comment("Cotton candy sheep weight. 0 to prevent spawning")
+					.comment("Unused in 1.21.1: spawn weights live in the biome data files (data/candyworld/worldgen/biome)")
 					.defineInRange("weightCottonCandySheep", 140, 1, Integer.MAX_VALUE);
 
 			weightEasterChicken = builder
-					.comment("Easter chicken weight. 0 to prevent spawning")
+					.comment("Unused in 1.21.1: spawn weights live in the biome data files (data/candyworld/worldgen/biome)")
 					.defineInRange("weightEasterChicken", 140, 1, Integer.MAX_VALUE);
 
 			weightGummyMouse = builder
-					.comment("Gummy mice weight. 0 to prevent spawning")
+					.comment("Unused in 1.21.1: spawn weights live in the biome data files (data/candyworld/worldgen/biome)")
 					.defineInRange("weightGummyMouse", 140, 1, Integer.MAX_VALUE);
 
 			weightGummyBear = builder
-					.comment("Gummy bear weight. 0 to prevent spawning")
+					.comment("Unused in 1.21.1: spawn weights live in the biome data files (data/candyworld/worldgen/biome)")
 					.defineInRange("weightGummyBear", 110, 1, Integer.MAX_VALUE);
 
 			preventModdedMobSpawn = builder
-					.comment("setting this to true should prevent any non-Candy World mobs from spawning in candy world biomes")
+					.comment("Unused in 1.21.1: the Candy World biome data files already only list Candy World creatures")
 					.define("preventModdedMobSpawn", false);
 
 			builder.pop();

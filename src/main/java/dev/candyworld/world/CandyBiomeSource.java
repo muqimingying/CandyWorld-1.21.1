@@ -56,8 +56,10 @@ public class CandyBiomeSource extends BiomeSource {
 		}
 
 		// Snap to 4-block cells, then add a deterministic per-cell jitter so borders are not perfectly straight.
-		Climate.TargetPoint point = sampler.sample(x, 0, z);
-		RandomSource random = RandomSource.create(net.minecraft.util.Mth.getSeed(x, 0, z));
+		int cellX = x & ~3;
+		int cellZ = z & ~3;
+		Climate.TargetPoint point = sampler.sample(cellX, 0, cellZ);
+		RandomSource random = RandomSource.create(net.minecraft.util.Mth.getSeed(cellX, 0, cellZ));
 		double value = point.temperature() * 1.4D + point.humidity() * 0.8D + (random.nextDouble() - 0.5D) * 0.3D;
 
 		int index;

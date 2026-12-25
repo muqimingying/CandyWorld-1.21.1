@@ -67,16 +67,20 @@ public class CandyGrassBlock extends Block implements BonemealableBlock {
 
 	@Override
 	public boolean isValidBonemealTarget(LevelReader worldIn, BlockPos pos, BlockState state) {
-		return state.is(ModBlocks.DARK_CANDY_GRASS.get()) && state.canSustainPlant(worldIn, pos, Direction.UP, ModBlocks.COTTON_CANDY_PLANT.get().defaultBlockState()).isTrue();
+		// Upstream required dark grass here but plain grass in isBonemealSuccess, so bone meal never did anything.
+		return (state.is(ModBlocks.CANDY_GRASS_BLOCK.get()) || state.is(ModBlocks.CHOCOLATE_COVERED_WHITE_BROWNIE.get()) || state.is(ModBlocks.DARK_CANDY_GRASS.get()))
+				&& worldIn.getBlockState(pos.above()).isAir();
 	}
 
 	@Override
 	public boolean isBonemealSuccess(Level world, RandomSource rand, BlockPos pos, BlockState state) {
-		return state.is(ModBlocks.CANDY_GRASS_BLOCK.get());
+		return true;
 	}
 
 	@Override
 	public void performBonemeal(ServerLevel worldIn, RandomSource rand, BlockPos pos, BlockState state) {
-		worldIn.setBlockAndUpdate(pos.above(), ModBlocks.COTTON_CANDY_PLANT.get().defaultBlockState());
+		if (worldIn.getBlockState(pos.above()).isAir()) {
+			worldIn.setBlockAndUpdate(pos.above(), ModBlocks.COTTON_CANDY_PLANT.get().defaultBlockState());
+		}
 	}
 }
