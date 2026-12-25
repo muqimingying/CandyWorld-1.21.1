@@ -46,6 +46,7 @@ public class CandyCaneFeature extends Feature<CandyPatchConfiguration> {
 					random.nextInt(config.xzSpread() + 1) - random.nextInt(config.xzSpread() + 1),
 					-yOffset,
 					random.nextInt(config.xzSpread() + 1) - random.nextInt(config.xzSpread() + 1));
+			if (!level.ensureCanWrite(cursor)) { continue; }
 			if (RandomRotatedPatchFeature.isReplaceable(level, cursor, config.canReplace()) && state.canSurvive(level, cursor)) {
 				int height = config.columnHeight().sample(random);
 				for (int h = 0; h < height; h++) {

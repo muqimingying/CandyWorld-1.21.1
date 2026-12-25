@@ -2,20 +2,23 @@
   "feature": "candyworld:ore_cookie",
   "placement": [
     {
-      "type": "minecraft:count",
-      "count": 50
+      "count": 50,
+      "type": "minecraft:count"
     },
     {
       "type": "minecraft:in_square"
     },
     {
-      "min_inclusive": {
-        "above_bottom": 32
+      "height": {
+        "min_inclusive": {
+          "above_bottom": 32
+        },
+        "type": "minecraft:uniform",
+        "max_inclusive": {
+          "below_top": 45
+        }
       },
-      "type": "minecraft:height_uniform",
-      "max_inclusive": {
-        "below_top": 45
-      }
+      "type": "minecraft:height_range"
     },
     {
       "type": "minecraft:biome"

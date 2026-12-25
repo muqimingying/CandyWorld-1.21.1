@@ -1,17 +1,18 @@
 {
-  "type": "candyworld:teleport_ore",
   "config": {
-    "size": 1,
-    "discard_chance_on_air_exposure": 0.0,
     "targets": [
       {
         "state": {
           "Name": "candyworld:teleporter_ore"
         },
-        "rule": {
-          "tag": "candyworld:sugar"
+        "target": {
+          "tag": "candyworld:sugar",
+          "predicate_type": "minecraft:tag_match"
         }
       }
-    ]
-  }
+    ],
+    "discard_chance_on_air_exposure": 0.0,
+    "size": 1
+  },
+  "type": "candyworld:teleport_ore"
 }

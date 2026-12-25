@@ -2,28 +2,28 @@
   "feature": "candyworld:lake_candy",
   "placement": [
     {
-      "type": "minecraft:rarity_filter",
-      "chance": 80
+      "chance": 80,
+      "type": "minecraft:rarity_filter"
     },
     {
-      "type": "minecraft:rarity_filter",
-      "chance": 8
+      "chance": 8,
+      "type": "minecraft:rarity_filter"
     },
     {
       "type": "minecraft:in_square"
     },
     {
-      "type": "minecraft:height_range",
       "height": {
-        "inner": 8,
         "min_inclusive": {
           "above_bottom": 0
         },
+        "inner": 8,
         "type": "minecraft:biased_to_bottom",
         "max_inclusive": {
           "absolute": 255
         }
-      }
+      },
+      "type": "minecraft:height_range"
     },
     {
       "type": "minecraft:biome"

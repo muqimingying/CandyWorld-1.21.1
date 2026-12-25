@@ -16,7 +16,7 @@
     "lava_level": {
       "above_bottom": 10
     },
-    "replaceable": "candyworld:candy_carver_replaceables",
+    "replaceable": "#candyworld:candy_carver_replaceables",
     "debug_settings": {
       "debug_mode": false
     },

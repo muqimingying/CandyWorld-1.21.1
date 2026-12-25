@@ -2,14 +2,13 @@
   "feature": "candyworld:lake_chocolate",
   "placement": [
     {
-      "type": "minecraft:rarity_filter",
-      "chance": 4
+      "chance": 4,
+      "type": "minecraft:rarity_filter"
     },
     {
       "type": "minecraft:in_square"
     },
     {
-      "type": "minecraft:height_range",
       "height": {
         "min_inclusive": {
           "absolute": 0
@@ -18,7 +17,8 @@
         "max_inclusive": {
           "absolute": 62
         }
-      }
+      },
+      "type": "minecraft:height_range"
     },
     {
       "type": "minecraft:biome"

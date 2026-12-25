@@ -1,55 +1,56 @@
 {
-  "type": "minecraft:tree",
   "config": {
-    "foliage_provider": {
-      "type": "minecraft:block",
-      "result_state": {
-        "Name": "candyworld:cotton_candy_leaves"
-      }
+    "decorators": [],
+    "dirt_provider": {
+      "state": {
+        "Name": "candyworld:milk_brownie_block"
+      },
+      "type": "minecraft:simple_state_provider"
     },
-    "trunk_provider": {
-      "type": "minecraft:block",
-      "result_state": {
-        "Name": "candyworld:white_candy_cane_block"
-      }
+    "foliage_provider": {
+      "state": {
+        "Name": "candyworld:cotton_candy_leaves"
+      },
+      "type": "minecraft:simple_state_provider"
     },
     "ignore_vines": true,
-    "trunk_placer": {
-      "height_rand_a": 2,
-      "base_height": 5,
-      "height_rand_b": 1,
-      "type": "candyworld:candy_straight_trunk_placer"
+    "trunk_provider": {
+      "state": {
+        "Name": "candyworld:white_candy_cane_block"
+      },
+      "type": "minecraft:simple_state_provider"
     },
-    "minimum_size": {
-      "upper_size": 1,
-      "lower_size": 0,
-      "type": "minecraft:two_layers_feature_size",
-      "limit": 1
+    "trunk_placer": {
+      "height_rand_b": 1,
+      "base_height": 5,
+      "type": "candyworld:candy_straight_trunk_placer",
+      "height_rand_a": 2
     },
     "foliage_placer": {
-      "radius": {
-        "min_inclusive": 1,
-        "type": "minecraft:uniform",
-        "max_inclusive": 2
-      },
       "trunk_height": {
         "min_inclusive": 1,
         "type": "minecraft:uniform",
         "max_inclusive": 1
       },
-      "type": "candyworld:cotton_candy_foliage_placer",
       "offset": {
         "min_inclusive": 0,
         "type": "minecraft:uniform",
         "max_inclusive": 2
-      }
+      },
+      "radius": {
+        "min_inclusive": 1,
+        "type": "minecraft:uniform",
+        "max_inclusive": 2
+      },
+      "type": "candyworld:cotton_candy_foliage_placer"
     },
     "force_dirt": false,
-    "dirt_provider": {
-      "type": "minecraft:block",
-      "result_state": {
-        "Name": "candyworld:milk_brownie_block"
-      }
+    "minimum_size": {
+      "lower_size": 0,
+      "limit": 1,
+      "upper_size": 1,
+      "type": "minecraft:two_layers_feature_size"
     }
-  }
+  },
+  "type": "minecraft:tree"
 }

@@ -1,17 +1,17 @@
 {
-  "type": "candyworld:candy_lake",
   "config": {
     "fluid": {
-      "type": "minecraft:block",
-      "result_state": {
+      "state": {
         "Name": "candyworld:liquid_chocolate"
-      }
+      },
+      "type": "minecraft:simple_state_provider"
     },
     "barrier": {
-      "type": "minecraft:simple_state_provider",
       "state": {
         "Name": "minecraft:air"
-      }
+      },
+      "type": "minecraft:simple_state_provider"
     }
-  }
+  },
+  "type": "candyworld:candy_lake"
 }

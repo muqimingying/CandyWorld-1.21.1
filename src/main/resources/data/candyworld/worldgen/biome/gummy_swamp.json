@@ -32,8 +32,6 @@
     [],
     [],
     [
-      "minecraft:ore_coal",
-      "minecraft:ore_iron",
       "minecraft:ore_gold",
       "minecraft:ore_redstone",
       "minecraft:ore_diamond",
@@ -93,16 +91,16 @@
     ],
     "creature": [
       {
-        "minCount": 4,
         "weight": 140,
-        "type": "candyworld:gummy_mouse",
-        "maxCount": 10
+        "minCount": 4,
+        "maxCount": 10,
+        "type": "candyworld:gummy_mouse"
       },
       {
-        "minCount": 2,
         "weight": 110,
-        "type": "candyworld:gummy_bear",
-        "maxCount": 5
+        "minCount": 2,
+        "maxCount": 5,
+        "type": "candyworld:gummy_bear"
       }
     ],
     "ambient": [

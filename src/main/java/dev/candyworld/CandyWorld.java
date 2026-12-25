@@ -22,7 +22,6 @@ public class CandyWorld {
 
     public CandyWorld(IEventBus modBus) {
         ModLoadingContext.get().getActiveContainer().registerConfig(ModConfig.Type.COMMON, CandyConfig.commonSpec);
-        modBus.register(CandyConfig.class);
 
         ModFluids.FLUID_TYPES.register(modBus);
         ModFluids.FLUIDS.register(modBus);

@@ -385,12 +385,12 @@
       {
         "if_true": {
           "random_name": "minecraft:bedrock_floor",
-          "false_at_and_above": {
-            "absolute": 0
-          },
-          "type": "minecraft:vertical_gradient",
           "true_at_and_below": {
             "absolute": -64
+          },
+          "type": "minecraft:vertical_gradient",
+          "false_at_and_above": {
+            "absolute": 0
           }
         },
         "then_run": {
@@ -409,38 +409,38 @@
           "sequence": [
             {
               "if_true": {
+                "type": "minecraft:biome",
                 "biome_is": [
                   "candyworld:gummy_swamp"
-                ],
-                "type": "minecraft:biome"
+                ]
               },
               "then_run": {
                 "sequence": [
                   {
                     "if_true": {
                       "max_threshold": -0.75,
+                      "min_threshold": -1000000000.0,
                       "noise": "minecraft:surface",
-                      "type": "minecraft:noise_threshold",
-                      "min_threshold": -1000000000.0
+                      "type": "minecraft:noise_threshold"
                     },
                     "then_run": {
                       "sequence": [
                         {
                           "if_true": {
                             "surface_type": "floor",
-                            "offset": 0,
                             "add_surface_depth": false,
-                            "secondary_depth_range": 0,
-                            "type": "minecraft:stone_depth"
+                            "offset": 0,
+                            "type": "minecraft:stone_depth",
+                            "secondary_depth_range": 0
                           },
                           "then_run": {
                             "sequence": [
                               {
                                 "if_true": {
                                   "invert": {
-                                    "offset": -1,
-                                    "add_stone_depth": false,
                                     "surface_depth_multiplier": 0,
+                                    "add_stone_depth": false,
+                                    "offset": -1,
                                     "type": "minecraft:water"
                                   },
                                   "type": "minecraft:not"
@@ -467,10 +467,10 @@
                         {
                           "if_true": {
                             "surface_type": "floor",
-                            "offset": 0,
                             "add_surface_depth": true,
-                            "secondary_depth_range": 0,
-                            "type": "minecraft:stone_depth"
+                            "offset": 0,
+                            "type": "minecraft:stone_depth",
+                            "secondary_depth_range": 0
                           },
                           "then_run": {
                             "result_state": {
@@ -488,28 +488,28 @@
                   {
                     "if_true": {
                       "max_threshold": -0.5,
+                      "min_threshold": -0.75,
                       "noise": "minecraft:surface",
-                      "type": "minecraft:noise_threshold",
-                      "min_threshold": -0.75
+                      "type": "minecraft:noise_threshold"
                     },
                     "then_run": {
                       "sequence": [
                         {
                           "if_true": {
                             "surface_type": "floor",
-                            "offset": 0,
                             "add_surface_depth": false,
-                            "secondary_depth_range": 0,
-                            "type": "minecraft:stone_depth"
+                            "offset": 0,
+                            "type": "minecraft:stone_depth",
+                            "secondary_depth_range": 0
                           },
                           "then_run": {
                             "sequence": [
                               {
                                 "if_true": {
                                   "invert": {
-                                    "offset": -1,
-                                    "add_stone_depth": false,
                                     "surface_depth_multiplier": 0,
+                                    "add_stone_depth": false,
+                                    "offset": -1,
                                     "type": "minecraft:water"
                                   },
                                   "type": "minecraft:not"
@@ -536,10 +536,10 @@
                         {
                           "if_true": {
                             "surface_type": "floor",
-                            "offset": 0,
                             "add_surface_depth": true,
-                            "secondary_depth_range": 0,
-                            "type": "minecraft:stone_depth"
+                            "offset": 0,
+                            "type": "minecraft:stone_depth",
+                            "secondary_depth_range": 0
                           },
                           "then_run": {
                             "result_state": {
@@ -557,28 +557,28 @@
                   {
                     "if_true": {
                       "max_threshold": -0.25,
+                      "min_threshold": -0.5,
                       "noise": "minecraft:surface",
-                      "type": "minecraft:noise_threshold",
-                      "min_threshold": -0.5
+                      "type": "minecraft:noise_threshold"
                     },
                     "then_run": {
                       "sequence": [
                         {
                           "if_true": {
                             "surface_type": "floor",
-                            "offset": 0,
                             "add_surface_depth": false,
-                            "secondary_depth_range": 0,
-                            "type": "minecraft:stone_depth"
+                            "offset": 0,
+                            "type": "minecraft:stone_depth",
+                            "secondary_depth_range": 0
                           },
                           "then_run": {
                             "sequence": [
                               {
                                 "if_true": {
                                   "invert": {
-                                    "offset": -1,
-                                    "add_stone_depth": false,
                                     "surface_depth_multiplier": 0,
+                                    "add_stone_depth": false,
+                                    "offset": -1,
                                     "type": "minecraft:water"
                                   },
                                   "type": "minecraft:not"
@@ -605,10 +605,10 @@
                         {
                           "if_true": {
                             "surface_type": "floor",
-                            "offset": 0,
                             "add_surface_depth": true,
-                            "secondary_depth_range": 0,
-                            "type": "minecraft:stone_depth"
+                            "offset": 0,
+                            "type": "minecraft:stone_depth",
+                            "secondary_depth_range": 0
                           },
                           "then_run": {
                             "result_state": {
@@ -626,28 +626,28 @@
                   {
                     "if_true": {
                       "max_threshold": 0.0,
+                      "min_threshold": -0.25,
                       "noise": "minecraft:surface",
-                      "type": "minecraft:noise_threshold",
-                      "min_threshold": -0.25
+                      "type": "minecraft:noise_threshold"
                     },
                     "then_run": {
                       "sequence": [
                         {
                           "if_true": {
                             "surface_type": "floor",
-                            "offset": 0,
                             "add_surface_depth": false,
-                            "secondary_depth_range": 0,
-                            "type": "minecraft:stone_depth"
+                            "offset": 0,
+                            "type": "minecraft:stone_depth",
+                            "secondary_depth_range": 0
                           },
                           "then_run": {
                             "sequence": [
                               {
                                 "if_true": {
                                   "invert": {
-                                    "offset": -1,
-                                    "add_stone_depth": false,
                                     "surface_depth_multiplier": 0,
+                                    "add_stone_depth": false,
+                                    "offset": -1,
                                     "type": "minecraft:water"
                                   },
                                   "type": "minecraft:not"
@@ -674,10 +674,10 @@
                         {
                           "if_true": {
                             "surface_type": "floor",
-                            "offset": 0,
                             "add_surface_depth": true,
-                            "secondary_depth_range": 0,
-                            "type": "minecraft:stone_depth"
+                            "offset": 0,
+                            "type": "minecraft:stone_depth",
+                            "secondary_depth_range": 0
                           },
                           "then_run": {
                             "result_state": {
@@ -695,28 +695,28 @@
                   {
                     "if_true": {
                       "max_threshold": 0.25,
+                      "min_threshold": 0.0,
                       "noise": "minecraft:surface",
-                      "type": "minecraft:noise_threshold",
-                      "min_threshold": 0.0
+                      "type": "minecraft:noise_threshold"
                     },
                     "then_run": {
                       "sequence": [
                         {
                           "if_true": {
                             "surface_type": "floor",
-                            "offset": 0,
                             "add_surface_depth": false,
-                            "secondary_depth_range": 0,
-                            "type": "minecraft:stone_depth"
+                            "offset": 0,
+                            "type": "minecraft:stone_depth",
+                            "secondary_depth_range": 0
                           },
                           "then_run": {
                             "sequence": [
                               {
                                 "if_true": {
                                   "invert": {
-                                    "offset": -1,
-                                    "add_stone_depth": false,
                                     "surface_depth_multiplier": 0,
+                                    "add_stone_depth": false,
+                                    "offset": -1,
                                     "type": "minecraft:water"
                                   },
                                   "type": "minecraft:not"
@@ -743,10 +743,10 @@
                         {
                           "if_true": {
                             "surface_type": "floor",
-                            "offset": 0,
                             "add_surface_depth": true,
-                            "secondary_depth_range": 0,
-                            "type": "minecraft:stone_depth"
+                            "offset": 0,
+                            "type": "minecraft:stone_depth",
+                            "secondary_depth_range": 0
                           },
                           "then_run": {
                             "result_state": {
@@ -764,28 +764,28 @@
                   {
                     "if_true": {
                       "max_threshold": 0.5,
+                      "min_threshold": 0.25,
                       "noise": "minecraft:surface",
-                      "type": "minecraft:noise_threshold",
-                      "min_threshold": 0.25
+                      "type": "minecraft:noise_threshold"
                     },
                     "then_run": {
                       "sequence": [
                         {
                           "if_true": {
                             "surface_type": "floor",
-                            "offset": 0,
                             "add_surface_depth": false,
-                            "secondary_depth_range": 0,
-                            "type": "minecraft:stone_depth"
+                            "offset": 0,
+                            "type": "minecraft:stone_depth",
+                            "secondary_depth_range": 0
                           },
                           "then_run": {
                             "sequence": [
                               {
                                 "if_true": {
                                   "invert": {
-                                    "offset": -1,
-                                    "add_stone_depth": false,
                                     "surface_depth_multiplier": 0,
+                                    "add_stone_depth": false,
+                                    "offset": -1,
                                     "type": "minecraft:water"
                                   },
                                   "type": "minecraft:not"
@@ -812,10 +812,10 @@
                         {
                           "if_true": {
                             "surface_type": "floor",
-                            "offset": 0,
                             "add_surface_depth": true,
-                            "secondary_depth_range": 0,
-                            "type": "minecraft:stone_depth"
+                            "offset": 0,
+                            "type": "minecraft:stone_depth",
+                            "secondary_depth_range": 0
                           },
                           "then_run": {
                             "result_state": {
@@ -833,28 +833,28 @@
                   {
                     "if_true": {
                       "max_threshold": 0.75,
+                      "min_threshold": 0.5,
                       "noise": "minecraft:surface",
-                      "type": "minecraft:noise_threshold",
-                      "min_threshold": 0.5
+                      "type": "minecraft:noise_threshold"
                     },
                     "then_run": {
                       "sequence": [
                         {
                           "if_true": {
                             "surface_type": "floor",
-                            "offset": 0,
                             "add_surface_depth": false,
-                            "secondary_depth_range": 0,
-                            "type": "minecraft:stone_depth"
+                            "offset": 0,
+                            "type": "minecraft:stone_depth",
+                            "secondary_depth_range": 0
                           },
                           "then_run": {
                             "sequence": [
                               {
                                 "if_true": {
                                   "invert": {
-                                    "offset": -1,
-                                    "add_stone_depth": false,
                                     "surface_depth_multiplier": 0,
+                                    "add_stone_depth": false,
+                                    "offset": -1,
                                     "type": "minecraft:water"
                                   },
                                   "type": "minecraft:not"
@@ -881,10 +881,10 @@
                         {
                           "if_true": {
                             "surface_type": "floor",
-                            "offset": 0,
                             "add_surface_depth": true,
-                            "secondary_depth_range": 0,
-                            "type": "minecraft:stone_depth"
+                            "offset": 0,
+                            "type": "minecraft:stone_depth",
+                            "secondary_depth_range": 0
                           },
                           "then_run": {
                             "result_state": {
@@ -902,28 +902,28 @@
                   {
                     "if_true": {
                       "max_threshold": 1000000000.0,
+                      "min_threshold": 0.75,
                       "noise": "minecraft:surface",
-                      "type": "minecraft:noise_threshold",
-                      "min_threshold": 0.75
+                      "type": "minecraft:noise_threshold"
                     },
                     "then_run": {
                       "sequence": [
                         {
                           "if_true": {
                             "surface_type": "floor",
-                            "offset": 0,
                             "add_surface_depth": false,
-                            "secondary_depth_range": 0,
-                            "type": "minecraft:stone_depth"
+                            "offset": 0,
+                            "type": "minecraft:stone_depth",
+                            "secondary_depth_range": 0
                           },
                           "then_run": {
                             "sequence": [
                               {
                                 "if_true": {
                                   "invert": {
-                                    "offset": -1,
-                                    "add_stone_depth": false,
                                     "surface_depth_multiplier": 0,
+                                    "add_stone_depth": false,
+                                    "offset": -1,
                                     "type": "minecraft:water"
                                   },
                                   "type": "minecraft:not"
@@ -950,10 +950,10 @@
                         {
                           "if_true": {
                             "surface_type": "floor",
-                            "offset": 0,
                             "add_surface_depth": true,
-                            "secondary_depth_range": 0,
-                            "type": "minecraft:stone_depth"
+                            "offset": 0,
+                            "type": "minecraft:stone_depth",
+                            "secondary_depth_range": 0
                           },
                           "then_run": {
                             "result_state": {
@@ -975,29 +975,29 @@
             },
             {
               "if_true": {
+                "type": "minecraft:biome",
                 "biome_is": [
                   "candyworld:chocolate_forest"
-                ],
-                "type": "minecraft:biome"
+                ]
               },
               "then_run": {
                 "sequence": [
                   {
                     "if_true": {
                       "surface_type": "floor",
-                      "offset": 0,
                       "add_surface_depth": false,
-                      "secondary_depth_range": 0,
-                      "type": "minecraft:stone_depth"
+                      "offset": 0,
+                      "type": "minecraft:stone_depth",
+                      "secondary_depth_range": 0
                     },
                     "then_run": {
                       "sequence": [
                         {
                           "if_true": {
                             "invert": {
-                              "offset": -1,
-                              "add_stone_depth": false,
                               "surface_depth_multiplier": 0,
+                              "add_stone_depth": false,
+                              "offset": -1,
                               "type": "minecraft:water"
                             },
                             "type": "minecraft:not"
@@ -1024,10 +1024,10 @@
                   {
                     "if_true": {
                       "surface_type": "floor",
-                      "offset": 0,
                       "add_surface_depth": true,
-                      "secondary_depth_range": 0,
-                      "type": "minecraft:stone_depth"
+                      "offset": 0,
+                      "type": "minecraft:stone_depth",
+                      "secondary_depth_range": 0
                     },
                     "then_run": {
                       "result_state": {
@@ -1047,19 +1047,19 @@
                 {
                   "if_true": {
                     "surface_type": "floor",
-                    "offset": 0,
                     "add_surface_depth": false,
-                    "secondary_depth_range": 0,
-                    "type": "minecraft:stone_depth"
+                    "offset": 0,
+                    "type": "minecraft:stone_depth",
+                    "secondary_depth_range": 0
                   },
                   "then_run": {
                     "sequence": [
                       {
                         "if_true": {
                           "invert": {
-                            "offset": -1,
-                            "add_stone_depth": false,
                             "surface_depth_multiplier": 0,
+                            "add_stone_depth": false,
+                            "offset": -1,
                             "type": "minecraft:water"
                           },
                           "type": "minecraft:not"
@@ -1086,10 +1086,10 @@
                 {
                   "if_true": {
                     "surface_type": "floor",
-                    "offset": 0,
                     "add_surface_depth": true,
-                    "secondary_depth_range": 0,
-                    "type": "minecraft:stone_depth"
+                    "offset": 0,
+                    "type": "minecraft:stone_depth",
+                    "secondary_depth_range": 0
                   },
                   "then_run": {
                     "result_state": {
@@ -1119,9 +1119,9 @@
   "structures": {
     "structures": {
       "minecraft:mineshaft": {
-        "separation": 0,
+        "spacing": 1,
         "salt": 0,
-        "spacing": 1
+        "separation": 0
       }
     }
   }

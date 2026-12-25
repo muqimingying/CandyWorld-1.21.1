@@ -116,7 +116,10 @@ public class GummyBearEntity extends PolarBear {
 		return new GummyBearEntity(level);
 	}
 
-	static class GroupData implements SpawnGroupData {
+	static class GroupData extends AgeableMob.AgeableMobGroupData {
+		GroupData() { super(false); }
+
+
 		public boolean madeParent;
 		public boolean madeSecondParent;
 		public EnumGummy color;

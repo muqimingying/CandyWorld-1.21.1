@@ -31,6 +31,7 @@ public class RandomRotatedPatchFeature extends Feature<CandyPatchConfiguration> 
 					random.nextInt(config.xzSpread() + 1) - random.nextInt(config.xzSpread() + 1),
 					random.nextInt(config.ySpread() + 1) - random.nextInt(config.ySpread() + 1),
 					random.nextInt(config.xzSpread() + 1) - random.nextInt(config.xzSpread() + 1));
+			if (!level.ensureCanWrite(cursor)) { continue; }
 			BlockPos below = cursor.below();
 			if (isReplaceable(level, cursor, config.canReplace()) && state.canSurvive(level, cursor) && !level.isEmptyBlock(below)) {
 				if (state.hasProperty(BlockStateProperties.HORIZONTAL_FACING)) {

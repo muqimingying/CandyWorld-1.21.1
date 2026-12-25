@@ -32,8 +32,6 @@
     [],
     [],
     [
-      "minecraft:ore_coal",
-      "minecraft:ore_iron",
       "minecraft:ore_gold",
       "minecraft:ore_redstone",
       "minecraft:ore_diamond",
@@ -98,10 +96,10 @@
     ],
     "creature": [
       {
-        "minCount": 3,
         "weight": 140,
-        "type": "candyworld:cotton_candy_sheep",
-        "maxCount": 6
+        "minCount": 3,
+        "maxCount": 6,
+        "type": "candyworld:cotton_candy_sheep"
       }
     ],
     "ambient": [

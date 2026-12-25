@@ -1,17 +1,15 @@
 {
-  "type": "candyworld:candy_cane",
   "config": {
-    "y_spread": 3,
-    "can_replace": false,
-    "project": false,
     "tries": 16,
+    "y_spread": 3,
     "column_height": {
       "min_inclusive": 1,
       "type": "minecraft:uniform",
       "max_inclusive": 16
     },
+    "can_replace": false,
+    "project": false,
     "state_provider": {
-      "type": "minecraft:weighted_state_provider",
       "entries": [
         {
           "data": {
@@ -25,8 +23,10 @@
           },
           "weight": 2
         }
-      ]
+      ],
+      "type": "minecraft:weighted_state_provider"
     },
     "xz_spread": 7
-  }
+  },
+  "type": "candyworld:candy_cane"
 }

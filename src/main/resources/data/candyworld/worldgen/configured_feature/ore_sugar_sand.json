@@ -1,17 +1,18 @@
 {
-  "type": "minecraft:ore",
   "config": {
-    "size": 20,
-    "discard_chance_on_air_exposure": 0.0,
     "targets": [
       {
         "state": {
           "Name": "candyworld:sugar_sand"
         },
-        "rule": {
-          "tag": "candyworld:sugar"
+        "target": {
+          "tag": "candyworld:sugar",
+          "predicate_type": "minecraft:tag_match"
         }
       }
-    ]
-  }
+    ],
+    "discard_chance_on_air_exposure": 0.0,
+    "size": 20
+  },
+  "type": "minecraft:ore"
 }
